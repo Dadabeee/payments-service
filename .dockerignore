@@ -1,0 +1,11 @@
+.git
+.gradle
+.idea
+.vscode
+build/classes
+build/generated
+build/reports
+build/test-results
+build/tmp
+**/__pycache__
+*.log
